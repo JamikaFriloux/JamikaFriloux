@@ -1,0 +1,106 @@
+/*
+ * Kavelli design tokens — the single source of truth for color, type, radius, shadow and motion.
+ * Tailwind utilities are generated from these variables in app/globals.css (@theme inline).
+ * Change the palette here; never hard-code hex values in components.
+ */
+:root {
+  /* Brand palette ------------------------------------------------------- */
+  --cream-50: #fffcf8;
+  --cream-100: #fbf6f0;
+  --cream-200: #f4ebe0;
+  --blush-50: #fdf3f4;
+  --blush-100: #f9e2e6;
+  --blush-200: #f3c8d1;
+  --blush-300: #e8a5b5;
+  --lavender-50: #f6f2fc;
+  --lavender-100: #ece5f8;
+  --lavender-200: #dacdf0;
+  --lavender-300: #bfa9e2;
+  --berry-400: #b94a78;
+  --berry-500: #a3305f;
+  --berry-600: #8a2450;
+  --berry-700: #6f1c40;
+  --plum-600: #5b3157;
+  --plum-700: #4a2445;
+  --plum-800: #3a1c37;
+  --plum-900: #2a1428;
+
+  /* Semantic roles ------------------------------------------------------ */
+  --background: var(--cream-100);
+  --foreground: var(--plum-900);
+  --surface: var(--cream-50);
+  --surface-foreground: var(--plum-900);
+  --muted: var(--cream-200);
+  --muted-foreground: #6b5868;
+  --primary: var(--berry-600);
+  --primary-hover: var(--berry-700);
+  --primary-foreground: var(--cream-50);
+  --secondary: var(--lavender-100);
+  --secondary-foreground: var(--plum-800);
+  --accent: var(--blush-100);
+  --accent-foreground: var(--plum-800);
+  --border: #eaddd6;
+  --input: #e2d3cc;
+  --ring: var(--berry-400);
+  --destructive: #b42318;
+  --destructive-foreground: #fffcf8;
+  --success: #2f7a55;
+  --warning: #9a5b00;
+  --demo: var(--lavender-200);
+  --demo-foreground: var(--plum-800);
+
+  /* Typography ---------------------------------------------------------- */
+  --font-display: var(--font-fraunces), "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Shape --------------------------------------------------------------- */
+  --radius-sm: 0.625rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-pill: 999px;
+
+  /* Elevation (warm plum-tinted shadows, never grey) -------------------- */
+  --shadow-soft: 0 1px 2px rgb(58 28 55 / 0.04), 0 4px 16px rgb(58 28 55 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(58 28 55 / 0.05), 0 16px 40px rgb(58 28 55 / 0.10);
+
+  /* Motion -------------------------------------------------------------- */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 500ms;
+
+  /* Signature gradients ------------------------------------------------- */
+  --gradient-hero: radial-gradient(60% 60% at 15% 10%, var(--blush-100) 0%, transparent 60%),
+    radial-gradient(50% 50% at 90% 20%, var(--lavender-100) 0%, transparent 60%),
+    var(--cream-100);
+  --gradient-berry: linear-gradient(135deg, var(--berry-500) 0%, var(--plum-700) 100%);
+}
+
+/* Dark theme tokens (not toggled in Phase 1; kept in sync for later). */
+.dark {
+  --background: var(--plum-900);
+  --foreground: var(--cream-100);
+  --surface: var(--plum-800);
+  --surface-foreground: var(--cream-100);
+  --muted: var(--plum-700);
+  --muted-foreground: #d4c3cf;
+  --primary: var(--blush-200);
+  --primary-hover: var(--blush-300);
+  --primary-foreground: var(--plum-900);
+  --secondary: var(--plum-700);
+  --secondary-foreground: var(--cream-100);
+  --accent: var(--plum-600);
+  --accent-foreground: var(--cream-100);
+  --border: #4f2d4b;
+  --input: #5b3157;
+  --ring: var(--blush-300);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
