@@ -50,6 +50,21 @@ navigation only as clearly marked "Coming soon" entries (see `src/lib/navigation
 7. **Brand and tokens are central.** Product name, tagline and copy constants live in `src/config/brand.ts`. Colors, radii,
    shadows and fonts live in `src/styles/tokens.css`. Do not hard-code hex values or the word "Kavelli" in components.
 
+## Mandatory creative design workflow (Canva)
+
+Canva is the creative design partner for every customer-facing experience: landing page, creator landing page, brand
+landing page, pricing, authentication, onboarding, dashboards, campaign marketplace and anything new.
+
+1. Develop visual concepts in Canva (layouts, hero imagery, illustrations, branded graphics).
+2. **Present concepts to the product owner and get approval before implementing.**
+3. Export the approved assets from Canva into `public/brand/` (with the Canva design ID recorded in `docs/CREATIVE_DIRECTION.md`).
+4. Translate approved designs into responsive, accessible React components that keep text editable, buttons functional and SEO intact.
+5. Review the implemented page visually (screenshots, desktop and mobile) against the approved concept.
+6. Keep design tokens and reusable components consistent; extend `tokens.css` rather than inventing one-off styles.
+
+If Canva is unavailable, **stop and report it**. Never silently substitute a generic placeholder design; ask for approval
+before using an alternative. Creative direction, do's and don'ts live in `docs/CREATIVE_DIRECTION.md`.
+
 ## Conventions
 
 - Server Components by default; add `"use client"` only where interactivity requires it.
